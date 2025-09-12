@@ -1,1 +1,6 @@
 node_modules
+env_node
+
+# Python cache and compiled files
+__pycache__/
+*.pyc

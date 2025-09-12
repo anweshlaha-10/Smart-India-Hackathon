@@ -53,7 +53,7 @@ cp .env.example .env
 # Edit .env with your configuration
 
 # Run migrations
-python manage.py migrate
+python backend/manage.py migrate
 
 # Create superuser
 python manage.py createsuperuser
@@ -66,6 +66,11 @@ python manage.py runserver
 ```bash
 # Install dependencies
 npm install
+
+# (Recommended) Fix vulnerabilities
+npm audit fix
+# For critical issues, you may use:
+npm audit fix --force
 
 # Start development server
 npm start
